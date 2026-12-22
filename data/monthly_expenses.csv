@@ -1,0 +1,61 @@
+date,description,amount,payment_mode,category
+2026-11-01,Swiggy lunch order,320,UPI,
+2026-11-01,Metro rail card recharge,500,UPI,
+2026-11-02,Amazon refund cancelled item,-450,Card,
+2026-11-03,Petrol bunk fuel and snacks,1200,Card,
+2026-11-04,Electricity bill payment,1850,UPI,Bills
+2026-11-05,Apollo Pharmacy medicines,420,UPI,
+2026-11-05,Zomato dinner biryani,460,UPI,
+2026-11-06,Airtel broadband monthly bill,999,Card,Bills
+2026-11-06,Uber auto ride to office,145,UPI,Transport
+2026-11-07,BigBasket weekly groceries,1680,Card,
+2026-11-07,Starbucks iced latte,360,Card,Food
+2026-11-08,BookMyShow movie tickets,700,UPI,Entertainment
+2026-11-08,PVR popcorn and coke,520,UPI,
+2026-11-09,Myntra running shoes,2499,Card,Shopping
+2026-11-09,Rapido bike taxi,85,UPI,Transport
+2026-11-10,Chai point evening tea,110,UPI,
+2026-11-10,Netflix monthly subscription,499,Card,Entertainment
+2026-11-11,Flipkart refund damaged earpods,-1299,Card,
+2026-11-11,DMart household essentials,2150,Card,
+2026-11-12,Miscellaneous local shop payment,300,UPI,
+2026-11-12,HP petrol bunk fuel refill,1500,Card,Transport
+2026-11-13,Swiggy Instamart milk and bread,190,UPI,
+2026-11-13,MedPlus vitamin supplements,640,UPI,Health
+2026-11-14,Ola cab to railway station,410,UPI,
+2026-11-14,IRCTC train ticket booking,1320,Card,Travel
+2026-11-15,Water can delivery refill,120,Cash,Bills
+2026-11-15,Spotify premium renewal,119,UPI,Entertainment
+2026-11-16,Udemy Python course purchase,549,Card,
+2026-11-16,Local bakery birthday cake,850,Cash,Food
+2026-11-17,Jio mobile prepaid recharge,299,UPI,Bills
+2026-11-17,Unknown vendor UPI transfer,750,UPI,
+2026-11-18,KFC weekend combo meal,680,Card,
+2026-11-18,Decathlon yoga mat,899,Card,Health
+2026-11-19,Zomato refund late order,-180,UPI,
+2026-11-19,Metro train single journey,60,UPI,Transport
+2026-11-20,House rent November transfer,12000,Bank Transfer,Bills
+2026-11-20,Gym monthly membership fee,1500,UPI,Health
+2026-11-21,Blinkit snacks and cold drinks,340,UPI,
+2026-11-21,Nykaa skincare moisturizer,595,Card,Shopping
+2026-11-22,Tea stall and samosa,75,Cash,Food
+2026-11-22,Fastag toll recharge,500,UPI,Transport
+2026-11-23,Amazon office chair cushion,799,Card,
+2026-11-23,Electricity bill late fee adjustment,-50,UPI,Bills
+2026-11-24,Dr. Lal PathLabs blood test,1100,Card,Health
+2026-11-24,Uber cab return home,275,UPI,
+2026-11-25,Dominos pizza night,740,UPI,Food
+2026-11-25,Laundry and ironing service,260,Cash,
+2026-11-26,Google One cloud storage plan,130,Card,Bills
+2026-11-26,Gift shop wrapping and card,220,Cash,Shopping
+2026-11-27,Cash withdrawal ATM fee,25,Card,
+2026-11-27,Swiggy breakfast idli dosa,165,UPI,
+2026-11-28,IndianOil fuel refill,1000,Card,Transport
+2026-11-28,Crossword bookstore novel,499,Card,
+2026-11-29,Myntra refund returned shirt,-850,Card,Shopping
+2026-11-29,Supermarket fresh vegetables,430,Cash,
+2026-11-30,Miscellaneous transfer to friend,500,UPI,
+2026-11-30,Zomato late night dessert,290,UPI,
+2026-11-30,Parking fee mall basement,100,Cash,Transport
+2026-11-30,Dental clinic checkup fee,600,Card,Health
+2026-11-30,Zepto urgent groceries,380,UPI,
