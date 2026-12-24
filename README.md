@@ -1,28 +1,22 @@
-# Personal Expense Budget Advisor
+# AI-07 Personal Expense Budget Advisor
 
-An AI-powered expense categorizer and budget advisor built with Python, Streamlit, and Groq.
+- **Name:** Sivasubish S
+- **Course:** Generative AI Portfolio (TIME Chennai Campus Training)
+- **GitHub:** https://github.com/subish017/expense-budget-advisor
+- **Live App:** https://expense-budget-advisor-bnprkbecd4jjegxepgmj38.streamlit.app/
 
-## Live Demo
-https://expense-budget-advisor-bnprkbecd4jjegxepgmj38.streamlit.app
+## Skills Demonstrated
+- Prompt Engineering (zero-shot, structured JSON output, iterative refinement, scoring)
+- AI-Assisted Coding & Debugging (Python, Streamlit, Pandas, Plotly)
+- LLM API Integration (Groq API with `openai/gpt-oss-20b`)
+- Data Processing & Visualization (`monthly_expenses.csv`, interactive charts)
+- AI Productivity Workflows (summarization, email drafting, slide outlining)
+- Cloud Deployment (GitHub + Streamlit Community Cloud)
 
-## Problem Statement
-Manually categorizing monthly expenses and spotting overspending across messy CSV statements is time-consuming. This app automates blank/ambiguous row categorization with an LLM while keeping all financial math strictly accurate using pandas.
-
-## Dataset Source
-- `data/monthly_expenses.csv` (60-row sample monthly expense dataset in INR).
-
-## AI Workflow & Model
-- **Model:** `openai/gpt-oss-20b` (via Groq API)
-- **System Prompts:**
-  - `prompts/categorize_prompt.txt`: Assigns each blank row to a single expense category.
-  - `prompts/advice_prompt.txt`: Generates practical saving suggestions and budget summaries based on pandas-computed totals.
-
-## Test Results & Prompt Improvement
-- 10/10 test cases passed (documented in `test-log.md`), covering valid 60-row CSV upload, over/under-budget banners, empty CSV handling, missing `amount` column, negative refunds, ambiguous descriptions, non-numeric amounts, and CSV download.
-- **Prompt improvement:** Added one-shot Indian merchant examples (`Swiggy`/`Zomato` → `Food`, `Apollo Pharmacy` → `Health`, `Airtel`/`Jio` → `Bills`) to `prompts/categorize_prompt.txt` for more consistent categorization.
-
-## Responsible AI Checks
-- Displays a clear disclaimer that outputs are general budgeting tips only, not professional financial advice.
-- Reminds users not to upload bank account numbers, UPI IDs, or confidential personal data.
-- Keeps API keys out of GitHub using `.gitignore` and Streamlit Community Cloud Secrets.
--
+## Portfolio Contents
+1. `README.md` — Project overview, name, course, and skills
+2. `prompts/prompt_templates.md` — 5 prompt templates with before/after versions and scores
+3. `ai_coding/bug_fix_log.md` — AI-assisted coding and bug-fixing documentation
+4. `productivity/productivity_samples.md` — AI-generated summary, email, and slide outline
+5. `app.py` — Individual AI Mini-Project (Personal Expense Budget Advisor)
+6. `reflection.md` — Personal reflection on building this Generative AI portfolio
